@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background: #003087;
+    color: white;
+    text-align: center;
+}
+.header{
+    padding: 30px;
+}
+nav a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+.hero{
+    padding: 120px 20px;
+    background: #001f5b;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(autot-fit,minmax(260px,1fr));
+    gap: 20px;
+    padding: 40px;
+}
+.game img{
+    width: 100%;
+}
